@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Intermediate Task</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Contact Form</h1>
+
+    <!-- Contact Form -->
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Enter Name" required>
+        <input type="email" id="email" placeholder="Enter Email" required>
+        <textarea id="message" placeholder="Enter Message" required></textarea>
+        <button type="submit">Submit</button>
+    </form>
+
+    <p id="formMessage"></p>
+
+    <hr>
+
+    <!-- Responsive Layout Section -->
+    <h1>Responsive Layout</h1>
+    <div class="container">
+        <div class="box">Box 1</div>
+        <div class="box">Box 2</div>
+        <div class="box">Box 3</div>
+    </div>
+
+    <hr>
+
+    <!-- To-Do List -->
+    <h1>To-Do List</h1>
+    <input type="text" id="taskInput" placeholder="Enter Task">
+    <button onclick="addTask()">Add Task</button>
+    <ul id="taskList"></ul>
+
+    <script src="script.js"></script>
+</body>
+</html>
